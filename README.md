@@ -2,7 +2,7 @@
 
 # Pagani
 
-**Pagani** is the release line for the OnePlus 13t/s family. It ships in two variants that share one codebase and differ only in target device and region.
+**Pagani** is the release line for the OnePlus 13t/s family.
 
 ## Builds
 
